@@ -1,2 +1,106 @@
 
 /* Your CSS Code here. */
+/* Base page background */
+body {
+	margin: 0;
+	padding: 24px 16px;
+	background-color: #f4f6f9;
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+	color: #1f2937;
+}
+
+/* Card container */
+form {
+	max-width: 420px;
+	margin: 0 auto;
+	padding: 28px 24px;
+	background-color: #ffffff;
+	border: 1px solid #e5e7eb;
+	border-radius: 12px;
+	box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+}
+
+/* Labels */
+label {
+	display: inline-block;
+	margin-top: 12px;
+	font-size: 14px;
+	font-weight: 600;
+	color: #374151;
+}
+
+/* Inline labels for radio & checkbox options */
+input[type="radio"] + label,
+input[type="checkbox"] + label {
+	font-weight: 400;
+	margin-top: 6px;
+	margin-right: 14px;
+	cursor: pointer;
+}
+
+/* Text, email, password, tel, date, number & select */
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="url"],
+input[type="tel"],
+input[type="date"],
+input[type="number"],
+select {
+	width: 100%;
+	padding: 10px 12px;
+	margin-top: 6px;
+	border: 1px solid #d1d5db;
+	border-radius: 8px;
+	font-size: 14px;
+	color: #111827;
+	background-color: #ffffff;
+	box-sizing: border-box;
+	transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Focus ring */
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="password"]:focus,
+input[type="url"]:focus,
+input[type="tel"]:focus,
+input[type="date"]:focus,
+input[type="number"]:focus,
+select:focus {
+	outline: none;
+	border-color: #2563eb;
+	box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+/* Subtle accent color for radios & checkbox */
+input[type="radio"],
+input[type="checkbox"] {
+	margin-top: 12px;
+	accent-color: #2563eb;
+	cursor: pointer;
+}
+
+/* Submit button */
+button[type="submit"] {
+	display: block;
+	width: 100%;
+	margin: 20px auto 0;
+	padding: 12px 18px;
+	background-color: #2563eb;
+	color: #ffffff;
+	border: none;
+	border-radius: 8px;
+	font-size: 15px;
+	font-weight: 600;
+	cursor: pointer;
+	transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+button[type="submit"]:hover {
+	background-color: #1d4ed8;
+}
+
+button[type="submit"]:active {
+	transform: scale(0.99);
+}
