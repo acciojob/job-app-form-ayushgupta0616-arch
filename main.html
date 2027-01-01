@@ -9,6 +9,7 @@
 <body>
 	<!-- the entire body must be written by student -->
 	<form method="post">
+		<h1 style="text-align:center">Job Application Form</h1>
 		<label for="name">Name:</label>
 		<input id="name" type="text" name="name"required>
 		<br>
@@ -16,19 +17,27 @@
 		<input id="email" type="email" name="email"required>
 		<br>
 		<label for="gender">Gender:</label>
-		<!-- <br> -->
-		<input id="gender-m" type="radio" name="gender-m" required>
+		<br>
+		<input id="gender" type="radio" name="gender" required>
 		<label for="gender-m">Male</label>
-		<input id="gender-f" type="radio" name="gender-f" required>
+		<input id="gender" type="radio" name="gender" required>
 		<label for="gender-f">Female</label>
-		<input id="gender-o" type="radio" name="gender-o" required>
+		<input id="gender" type="radio" name="gender" required>
 		<label for="gender">Others</label>
+		<br>
+		<label for="laptop">Select a laptop brand:</label>
+		<select id="laptop" required>
+			<option disabled selected>--Please select an option--</option>
+			<option>Apple</option>
+			<option>Asus</option>
+			<option>HP</option>
+		</select>
 		<br>
 		<label for="age">Age:</label>
 		<input id="age" type="number" name="age"required>
 		<br>
 		<label for="dob">Date of Birth:</label>
-		<input id="age" type="number" name="age"required>
+		<input id="age" type="date" name="age"required>
 		<br>
 		<label for="password">Password:</label>
 		<input id="password" type="password" name="password"required>
